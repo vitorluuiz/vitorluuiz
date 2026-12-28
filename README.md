@@ -36,9 +36,9 @@ Essa trajetória profissional me proporcionou uma sólida base técnica e um dif
 No desenvolvimento, meu foco é a criação de aplicações escaláveis, distribuídas, resilientes e de alta performance, unindo o ecossistema robusto do **C# (.NET / .NET Core)** a interfaces dinâmicas em **React / Nextjs | vite**, além de integração de microsserviços especializados com **Python (IA e automação)** e arquiteturas orientadas a eventos em tempo real.
 
 - 🎯 **Objetivo:** Oportunidades como **Desenvolvedor Trainee, Júnior, Fullstack ou Analista Desenvolvedor**.
-- 🎓 **Formação:** Graduado em **Análise e Desenvolvimento de Sistemas** (Faculdade Carlos Drummond de Andrade) e Técnico em Desenvolvimento de Sistemas (**SENAI Informática**).
+- 🎓 **Formação:** Pós-Graduando em Inteligência Artificial, Graduado em **Análise e Desenvolvimento de Sistemas** (Faculdade Carlos Drummond de Andrade) e Técnico em Desenvolvimento de Sistemas (**SENAI Informática**).
 - 📜 **Certificação:** **Microsoft Certified: Azure AI Fundamentals (AI-900)**.
-- 📄 **Currículo Completo:** [Baixar / Visualizar PDF](./assets/VitorGoncalvesResume.pdf).
+- 📄 **Currículo Completo:** [Baixar / Visualizar PDF](./assets/curriculo_vitor_goncalves_dev_sistemas).
 - 🗣️ **Idiomas:** Português (Nativo) e Inglês intermediário com compreensão avançada de leitura e escrita técnica.
 
 ---
@@ -173,7 +173,7 @@ flowchart LR
 Estou disponível para novos desafios e colaborações técnicas!
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/vitorluuiz/vitorluuiz/main/assets/VitorGoncalvesResume.pdf" target="_blank">
+  <a href="https://raw.githubusercontent.com/vitorluuiz/vitorluuiz/main/assets/curriculo_vitor_goncalves_dev_sistemas" target="_blank">
     <img src="https://img.shields.io/badge/Baixar_Currículo_(PDF)-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Baixar Currículo PDF" />
   </a>
   <a href="https://www.linkedin.com/in/vitorluuiz/" target="_blank">
