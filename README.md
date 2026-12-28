@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/vitorluuiz/vitorluuiz/main/assets/VitorGoncalvesResume.pdf" target="_blank">
+  <a href="https://raw.githubusercontent.com/vitorluuiz/vitorluuiz/main/assets/curriculo_vitor_goncalves_dev_sistemas.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Baixar_Currículo_(PDF)-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Baixar Currículo PDF" />
   </a>
   <a href="https://www.linkedin.com/in/vitorluuiz/" target="_blank">
